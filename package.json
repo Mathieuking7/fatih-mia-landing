@@ -1,0 +1,6 @@
+{
+  "name": "fatih-mia-landing",
+  "scripts": {
+    "dev": "npx serve -l 3000 ."
+  }
+}
